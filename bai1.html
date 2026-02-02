@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let number = prompt("Nhap mot so cua ban vao");
+        let number1 =Number(number);
+        if(number % 2 ==0){
+            console.log("Day la so chan");
+        }else{
+            console.log("Day la so le");
+        }
+
+        if(number==0){
+            console.log("Day la so 0");
+        } else if(number>0){
+            console.log("Dayy la so duong");
+        }else{
+            console.log("Day la so am");
+        }
+        
+        if(number1>0){
+            for(let i=0;i<=number1;i++){
+                console.log("So la",i);
+            }
+        }else{
+            console.log("Gia tri n khong hop le de tao day so");
+        }
+    </script>
+</body>
+</html>
